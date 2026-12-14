@@ -26,7 +26,7 @@
 
 When someone knocks at night, you have to decide who to let inside. The port brings the original game's first-person exploration, conversations and visitor encounters to a native PlayStation Vita build.
 
-The project uses Unity 2018.2.19f1 and IL2CPP for PSP2. It adapts the controls, interface and rendering to the Vita's 960 × 544 screen and memory budget.
+The project uses **Unity 2018.2.19f1** and **IL2CPP for PSP2**. It adapts the controls, interface and rendering to the Vita's 960 × 544 screen and memory budget.
 
 ## Current status
 
@@ -34,10 +34,8 @@ The project uses Unity 2018.2.19f1 and IL2CPP for PSP2. It adapts the controls, 
 | --- | --- |
 | Build | Alpha, with testing on physical hardware in progress |
 | Title ID | `NHVT00001` |
-| Vita3K | The intro, entry into the house, window view, room cursor and first morning passed scripted tests. The neighbor appeared in the kitchen and his conversation completed. |
-| Video playback | The intro and 11 endings are encoded as H.264/AAC MP4 at 512 × 288 and 24 FPS for `sceAvPlayer`. The full intro and a 25-second excerpt from one ending passed playback tests with Vita3K's implementation of the module. |
 
-The full campaign and all ending routes still need end-to-end testing. On physical hardware, testing is focused on video performance, touch targets and the 3D sequence when a Visitor enters the house.
+The full campaign and all ending routes still need end-to-end testing.
 
 ## Screenshots
 
@@ -144,3 +142,19 @@ AI tools assisted with code analysis, compatibility fixes, build scripts, log an
 This is an independent, unofficial fan project. It operates separately from Trioskaz, CRITICAL REFLEX, Sony Interactive Entertainment and Unity.
 
 The original game's characters, artwork, dialogue, music and other content belong to their respective rights holders. Please support the original developers through the [official Steam release](https://store.steampowered.com/app/3180070/No_Im_not_a_Human/).
+
+---
+
+</div>
+
+<div align="center" style="background-color: #000000; border: 2px solid #ffffff; border-radius: 12px; padding: 20px; color: #ffffff;">
+
+  <a href="https://wolffsroom.github.io/WolffsRoomSite/">
+    <img src="https://github.com/user-attachments/assets/57c4ecdc-c759-41d9-9105-6c10487aad6b" alt="Wolff's Room" width="140">
+  </a>
+
+  <p>
+    <b>Wolff's Room</b>
+  </p>
+
+</div>
