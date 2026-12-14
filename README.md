@@ -12,6 +12,16 @@
   <a href="https://store.steampowered.com/app/3180070/No_Im_not_a_Human/">Original game on Steam</a>
 </p>
 
+<div align="center">
+  <a href="https://github.com/WolffsRoom/NotHumanVita/releases/latest"><img src="https://img.shields.io/github/v/release/WolffsRoom/NotHumanVita?style=for-the-badge&color=brightgreen&logo=github" alt="Latest public release"></a>
+  <a href="https://github.com/WolffsRoom/NotHumanVita/releases"><img src="https://img.shields.io/github/downloads/WolffsRoom/NotHumanVita/total?style=for-the-badge&color=blue&logo=github" alt="Downloads"></a>
+  <br>
+  <img src="https://img.shields.io/badge/SOURCE-WINDOWS%20PC-0078D4?style=for-the-badge" alt="Source Windows PC">
+  <img src="https://img.shields.io/badge/PLATFORM-PS%20VITA-003791?style=for-the-badge&logo=playstation&logoColor=white" alt="Platform PS Vita">
+  <img src="https://img.shields.io/badge/ENGINE-UNITY%202018.2.19f1-222222?style=for-the-badge&logo=unity&logoColor=white" alt="Unity 2018.2.19f1">
+  <br>
+</div>
+
 ## About
 
 When someone knocks at night, you have to decide who to let inside. The port brings the original game's first-person exploration, conversations and visitor encounters to a native PlayStation Vita build.
