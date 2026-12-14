@@ -1,10 +1,8 @@
-<h1 align="center">No, I'm not a Human · PS Vita</h1>
-
 <p align="center">
   <a href="assets/Vita_Screen.png"><img src="assets/Vita_Screen.png" alt="No, I'm not a Human artwork presented on a PlayStation Vita" width="900"></a>
 </p>
 
-<p align="center"><strong>Unofficial PlayStation Vita port by Wolff's Room</strong></p>
+<p align="center"><em>Unofficial PlayStation Vita port by <strong>Wolff's Room</strong>strong></em></p>
 
 <p align="center">
   <a href="https://github.com/WolffsRoom/NotHumanVita/releases">Releases</a> ·
@@ -27,6 +25,11 @@
 When someone knocks at night, you have to decide who to let inside. The port brings the original game's first-person exploration, conversations and visitor encounters to a native PlayStation Vita build.
 
 The project uses **Unity 2018.2.19f1** and **IL2CPP for PSP2**. It adapts the controls, interface and rendering to the Vita's 960 × 544 screen and memory budget.
+
+## Contents
+
+## About the project
+
 
 ## Current status
 
